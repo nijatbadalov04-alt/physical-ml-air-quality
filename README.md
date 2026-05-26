@@ -44,7 +44,7 @@ python scripts/05_evaluate.py
 - `scripts/` — reproducible pipeline scripts, numbered in execution order
 - `results/` — CSV outputs corresponding to the paper tables
 - `figures/` — paper figures (PNG)
-- `paper/` — final paper PDF
+- `paper/` — Paper PDF (to be added after arXiv submission)
 - `docs/` — data-source instructions, reproduction guide, feature dictionary
 - `tests/` — smoke tests
 
@@ -59,6 +59,15 @@ Raw data is **not** included in this repository (size and licensing). See
 
 The result CSVs and figures are included, so the theorem validation and figure regeneration run
 without any download.
+
+## Paper
+
+**Status:** Manuscript prepared for arXiv submission. The PDF will be added to `paper/` following the arXiv release.
+
+Once submitted:
+- **arXiv:** [link pending]
+- **Repository copy:** `paper/paper.pdf` [pending]
+- **Zenodo archive:** [DOI pending v1.0.0 release]
 
 ## Citation
 
