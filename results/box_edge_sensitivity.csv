@@ -1,0 +1,7 @@
+metric,horizon_h,all_26_stations,in_box_23_stations
+hybrid_csi,24,0.486,0.482
+hybrid_csi,48,0.432,0.432
+hybrid_csi,72,0.379,0.383
+hybrid_episode_coverage_split_cp,24,0.577,0.606
+hybrid_episode_coverage_split_cp,48,0.546,0.560
+hybrid_episode_coverage_split_cp,72,0.575,0.597

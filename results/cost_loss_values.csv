@@ -1,0 +1,5 @@
+model,V_r_0.1,V_r_0.2,V_r_0.5
+persistence,0.04,0.16,-0.34
+raw_cams,0.52,0.51,-0.10
+local_xgboost,-0.12,0.09,-0.15
+cams_ml_hybrid,0.41,0.49,0.24

@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or build on this work, please cite it as below."
+title: "Physical-ML Air Quality: Tail-Aware Forecasting and Conformal Calibration"
+abstract: >-
+  Code, results, and figures for a study of tail-aware PM2.5 episode forecasting in UK urban air
+  quality. The work shows that time-series foundation models beat persistence on average but not
+  on the episode tail, proves that episode coverage of any proxy-measurable conformal interval is
+  bounded by 1 - alpha/pi (a tight minimax ceiling), and shows that coupling the CAMS regional
+  forecast to machine-learning bias correction substantially closes the gap across 26 UK stations.
+type: software
+authors:
+  - family-names: Badalov
+    given-names: Nijat
+    affiliation: "Department of Automatic Control and Systems Engineering, The University of Sheffield"
+version: 1.0.0
+date-released: "2026-05-26"
+license: MIT
+repository-code: "https://github.com/nijatbadalov04-alt/physical-ml-air-quality"
+keywords:
+  - air quality
+  - PM2.5 episodes
+  - conformal prediction
+  - tail risk
+  - time-series foundation models
+  - chemistry-transport models
+  - CAMS
+  - operational forecasting
+preferred-citation:
+  type: article
+  title: "When Average Skill Fails the Tail: A Benchmark, a Tight Bound, and a Physical-ML Hybrid for Episodic Air-Quality Forecasting"
+  authors:
+    - family-names: Badalov
+      given-names: Nijat
+  year: 2026
+  notes: "Preprint. DOI to be added on release."

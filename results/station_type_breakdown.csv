@@ -1,0 +1,16 @@
+horizon,env_type,n,n_ep,top_mae_local,top_mae_hybrid,csi_local,csi_hybrid
+24,rural_background,183,18,12.29,6.76,0.111,0.36
+24,suburban_background,183,25,10.19,8.62,0.219,0.441
+24,urban_background,3062,388,10.4,6.89,0.2,0.503
+24,urban_industrial,182,22,9.89,6.97,0.241,0.447
+24,urban_traffic,1072,131,12.45,8.69,0.183,0.474
+48,rural_background,182,18,13.15,7.58,0.043,0.321
+48,suburban_background,182,25,9.59,8.31,0.103,0.419
+48,urban_background,3045,388,11.39,6.89,0.104,0.458
+48,urban_industrial,181,22,10.64,6.89,0.179,0.452
+48,urban_traffic,1067,131,13.55,8.79,0.099,0.374
+72,rural_background,181,18,13.83,9.45,0.038,0.296
+72,suburban_background,181,25,10.69,6.81,0.118,0.382
+72,urban_background,3028,388,12.1,7.46,0.088,0.389
+72,urban_industrial,180,22,10.62,6.31,0.194,0.395
+72,urban_traffic,1062,131,13.97,9.11,0.077,0.358
